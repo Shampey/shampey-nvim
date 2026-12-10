@@ -1,6 +1,6 @@
 local M = {}
 
-local scheme = 'palenightfall'
+local scheme = 'catppuccin-macchiato'
 
 function M.apply()
   vim.cmd('colorscheme ' .. scheme)

@@ -62,6 +62,8 @@ return {
         gopls = {},
         pyright = {},
         stylua = {},
+        gdtoolkit = {},
+        rust_analyzer = {},
         lua_ls = {
           on_init = function(client)
             if client.workspace_folders then
